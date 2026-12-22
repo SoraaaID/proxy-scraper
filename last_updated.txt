@@ -1,19 +1,19 @@
 ### MACHINE-PARSEABLE JSON (parseable by scripts) ###
 {
-  "updated_at_utc": "2026-12-22T15:48:26Z",
-  "updated_at_wib": "2026-12-22T22:48:26+07:00",
-  "duration_seconds": 196.02,
+  "updated_at_utc": "2026-12-22T21:07:50Z",
+  "updated_at_wib": "2026-12-23T04:07:50+07:00",
+  "duration_seconds": 206.9,
   "proxy_counts": {
-    "http": 236,
-    "socks4": 271,
-    "socks5": 263
+    "http": 332,
+    "socks4": 436,
+    "socks5": 398
   },
-  "total": 770,
+  "total": 1166,
   "status": "success",
   "anonymity_summary": {
-    "elite": 181,
-    "transparent": 45,
-    "anonymous": 544
+    "elite": 209,
+    "transparent": 111,
+    "anonymous": 846
   }
 }
 
@@ -21,20 +21,20 @@
 ══════════════════════════════════════════════════════════════
           Proxy Scraper - Status Pembaruan Terakhir
 ══════════════════════════════════════════════════════════════
-Waktu Update (UTC) : 2026-12-22 15:48:26 UTC
-Waktu Update (WIB) : 2026-12-22 22:48:26 WIB
-Durasi Scrape      : 196.02 detik
+Waktu Update (UTC) : 2026-12-22 21:07:50 UTC
+Waktu Update (WIB) : 2026-12-23 04:07:50 WIB
+Durasi Scrape      : 206.90 detik
 ══════════════════════════════════════════════════════════════
 Statistik Proxy:
-- HTTP / HTTPS     :    236 proxy
-- SOCKS4           :    271 proxy
-- SOCKS5           :    263 proxy
+- HTTP / HTTPS     :    332 proxy
+- SOCKS4           :    436 proxy
+- SOCKS5           :    398 proxy
 --------------------------------------------------
 Klasifikasi Anonimitas:
-- Anonymous       :    544 proxy
-- Elite           :    181 proxy
-- Transparent     :     45 proxy
+- Anonymous       :    846 proxy
+- Elite           :    209 proxy
+- Transparent     :    111 proxy
 --------------------------------------------------
-Total Keseluruhan  :    770 proxy
+Total Keseluruhan  :   1166 proxy
 Status Otomasi     : Berhasil Diperbarui
 ══════════════════════════════════════════════════════════════
